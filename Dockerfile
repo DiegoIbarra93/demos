@@ -1,4 +1,4 @@
-FROM nginx:1.30.7-alpine
+FROM nginx:1.30.9-alpine
 
 # Remove default nginx content
 RUN rm -rf /usr/share/nginx/html/*
